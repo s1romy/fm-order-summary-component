@@ -1,0 +1,234 @@
+/*
+## Colors
+### Primary
+- Blue 100: hsl(225, 100%, 94%)
+- Blue 700: hsl(245, 75%, 52%)
+
+### Neutral
+- Blue 50: hsl(225, 100%, 98%)
+- Gray 600: hsl(224, 23%, 55%)
+- Blue 950: hsl(223, 47%, 23%)
+
+## Typography
+### Body Copy
+- Font size (paragraph): 16px
+
+### Font
+- Family: [Red Hat Display](https://fonts.google.com/specimen/Red+Hat+Display)
+- Weights: 500, 700, 900
+
+*/
+
+:root {
+  --blue-plight: hsl(225, 100%, 94%);
+  --blue-pvivid: hsl(245, 75%, 52%);
+  --blue-nlight: hsl(225, 100%, 98%);
+  --gray: hsl(224, 23%, 55%);
+  --blue-ndark: hsl(223, 47%, 23%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* 얘가 있어야 align-items가 적용됨 */
+  justify-content: center;
+  align-items: center;
+  font-family: "Red Hat Display", sans-serif;
+  background-color: var(--blue-plight);
+  background-image: url(./images/pattern-background-desktop.svg);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: contain;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  width: 450px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 16px;
+  background-color: hsl(0, 0%, 100%);
+  box-shadow: 0 40px 40px -20px rgba(13, 48, 189, 0.15);
+}
+
+.hero-img {
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.letter-container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 100%;
+  padding: 45px 48px 20px 48px;
+}
+
+.letter-container h1 {
+  font-weight: 900;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.description {
+  padding: 0 30px;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  color: var(--gray);
+}
+
+.plan-container {
+  display: flex;
+  flex-direction: row;
+  width: 90%;
+  padding: 20px 30px;
+  border-radius: 16px;
+  background-color: var(--blue-nlight);
+  align-items: center;
+  justify-content: space-between;
+}
+
+.note-icon-container {
+  display: flex;
+  align-items: center;
+}
+
+.plan-detail-container {
+  display: flex;
+  flex-direction: column;
+  margin-left: 26px;
+  justify-content: center;
+  align-items: flex-start;
+}
+.plan-detail-container h3 {
+  font-weight: 800;
+  font-size: 18px;
+  margin-bottom: 3px;
+}
+
+.cost {
+  font-size: 18px;
+  color: var(--gray);
+}
+
+.change-box {
+  margin-left: auto;
+}
+
+.change-btn {
+  font-weight: 700;
+  color: var(--blue-pvivid);
+}
+
+.btn-container {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  padding: 20px 0;
+}
+
+.payment-btn {
+  padding: 20px 10px;
+  border-radius: 16px;
+  border: none;
+  box-shadow: 5px 20px 35px hsla(245, 75%, 52%, 0.5);
+  color: var(--blue-nlight);
+  background-color: var(--blue-pvivid);
+  font-size: 17px;
+  font-weight: 800;
+  font-family: "Red Hat Display", sans-serif;
+  cursor: pointer;
+}
+
+.payment-btn:hover {
+  background-color: hsla(245, 75%, 52%, 0.7);
+}
+
+.cancel-btn {
+  margin-top: 30px;
+  padding: 20px 20px;
+  font-weight: 800;
+  font-size: 17px;
+  color: var(--gray);
+  font-family: "Red Hat Display", sans-serif;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.attribution {
+  font-size: 11px;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 5px;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-image: url(./images/pattern-background-mobile.svg);
+    padding: 20px;
+  }
+
+  .main-container {
+    width: 100%;
+    max-width: 327px;
+  }
+
+  .hero-img {
+    width: 100%;
+  }
+
+  .letter-container {
+    padding: 30px 24px 20px 24px;
+  }
+
+  .letter-container h1 {
+    font-size: 22px;
+  }
+
+  .description {
+    font-size: 15px;
+    padding: 0 10px;
+  }
+
+  .plan-container {
+    padding: 16px 16px;
+  }
+
+  .plan-detail-container {
+    margin-left: 20px;
+  }
+
+  .plan-detail-container h3 {
+    font-size: 16px;
+  }
+
+  .cost {
+    font-size: 16px;
+  }
+
+  .btn-container {
+    padding: 24px 0 32px 0;
+  }
+
+  .payment-btn {
+    padding: 15px 10px;
+    font-size: 15px;
+  }
+
+  .cancel-btn {
+    padding: 15px 10px;
+    font-size: 15px;
+  }
+}
